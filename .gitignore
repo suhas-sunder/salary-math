@@ -5,3 +5,6 @@
 # React Router
 /.react-router/
 /build/
+
+# Generated Netlify adapter output must not be deployed as source.
+/.netlify/

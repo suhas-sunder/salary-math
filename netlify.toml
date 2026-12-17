@@ -1,12 +1,10 @@
-[[redirects]]
-  from = "/*/"
-  to = "/:splat"
-  status = 301
-
-
 [build]
-  command = "react-router build"
+  command = "npm run build:netlify"
   publish = "build/client"
+
+# Keep existing slashless canonicals; do not normalize URLs with redirects.
+[build.processing.html]
+  pretty_urls = false
 
 [dev]
   command = "react-router dev"
